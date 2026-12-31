@@ -156,3 +156,25 @@ HTML · CSS · JavaScript
 ### Hackathons & Innovation
 - Participating in collaborative software development and innovation challenges.
 - Exploring practical applications of AI, automation and full-stack development.
+
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thipparthi27&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thipparthi27&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=thipparthi27&theme=github-compact&hide_border=true&area=true" />
+
+</div>
+
+
+
+---
+
