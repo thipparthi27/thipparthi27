@@ -148,3 +148,17 @@ HTML · CSS · JavaScript
 </td>
 </tr>
 </table>
+
+---
+
+## Achievements & Hackathons
+
+### Code Relay 5.0 — IIT Bhubaneswar
+- Qualified for Round 2.
+- Selected to participate in the 30-hour hackathon.
+- Team: CODE FUSION
+- January 2027
+
+### Hackathons & Innovation
+- Participating in collaborative software development and innovation challenges.
+- Exploring practical applications of AI, automation and full-stack development.
