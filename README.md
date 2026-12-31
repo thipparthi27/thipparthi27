@@ -22,14 +22,10 @@ I'm an Artificial Intelligence and Machine Learning undergraduate with a strong 
 
 I enjoy transforming ideas into practical applications, building scalable web solutions, and exploring how AI can solve real-world problems.
 
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning
-- 💻 Interested in Full Stack Development and AI Engineering
-- 🤖 Exploring Agentic AI and intelligent automation
-- 🚀 Building practical projects and continuously learning
-
-
----
-
+- B.Tech in Artificial Intelligence & Machine Learning
+- Interested in Full Stack Development and AI Engineering
+- Exploring Agentic AI and intelligent automation
+- Building practical projects and continuously learning
 
 ---
 
@@ -94,31 +90,61 @@ Agentic AI · MCP · Next.js · Redux Toolkit
 
 ## Featured Projects
 
-### 01. NightShift
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### NightShift
+
 Agentic AI system for evidence-based build failure investigation and safe recovery.
 
-**Focus:** Agentic AI · MCP · Build Automation
+**Technologies**
 
-[View Repository](https://github.com/thipparthi27/NightShift)
+MCP · Agentic AI · Build Automation
 
-### 02. PlacementHub
-Full-stack MERN platform for placement-drive management, eligibility checking, skill-gap analysis and application tracking.
+[Explore Repository →](https://github.com/thipparthi27/NightShift)
 
-**Focus:** React · Node.js · Express · MongoDB
+</td>
+<td width="50%" valign="top">
 
-[View Repository](https://github.com/thipparthi27/PlacementHub)
+### PlacementHub
 
-### 03. RetinaGuard AI
-Deep learning project focused on automated diabetic retinopathy detection using CNN.
+Full-stack placement management platform with eligibility checking, skill-gap analysis and application tracking.
 
-**Focus:** Python · Deep Learning · Computer Vision
+**Technologies**
 
-[View Repository](https://github.com/thipparthi27/RetinaGuard-AI)
+React · Node.js · Express · MongoDB
 
-### 04. LeafyCart
-Plant marketplace web application.
+[Explore Repository →](https://github.com/thipparthi27/PlacementHub)
 
-**Focus:** HTML · CSS · JavaScript
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[View Repository](https://github.com/thipparthi27/LeafyCart)
+### RetinaGuard AI
 
+Deep learning project focused on automated diabetic retinopathy detection.
+
+**Technologies**
+
+Python · Deep Learning · Computer Vision
+
+[Explore Repository →](https://github.com/thipparthi27/RetinaGuard-AI)
+
+</td>
+<td width="50%" valign="top">
+
+### LeafyCart
+
+Plant marketplace web application designed to provide a simple online shopping experience.
+
+**Technologies**
+
+HTML · CSS · JavaScript
+
+[Explore Repository →](https://github.com/thipparthi27/LeafyCart)
+
+</td>
+</tr>
+</table>
