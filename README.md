@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**thipparthi27/thipparthi27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Sameeksha Thipparthi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### AI & ML Undergraduate | Full Stack Developer
+
+Building intelligent systems. Creating meaningful software.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thipparthi-sameeksha-202bb0352)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thipparthi27)
+
+</div>
+
+---
+
+## About Me
+
+I'm an Artificial Intelligence and Machine Learning undergraduate with a strong interest in full-stack development and intelligent software systems.
+
+I enjoy transforming ideas into practical applications, building scalable web solutions, and exploring how AI can solve real-world problems.
+
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning
+- 💻 Interested in Full Stack Development and AI Engineering
+- 🤖 Exploring Agentic AI and intelligent automation
+- 🚀 Building practical projects and continuously learning
+
