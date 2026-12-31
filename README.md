@@ -27,3 +27,37 @@ I enjoy transforming ideas into practical applications, building scalable web so
 - 🤖 Exploring Agentic AI and intelligent automation
 - 🚀 Building practical projects and continuously learning
 
+
+---
+
+## Technical Skills
+
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,python,php" />
+</p>
+
+### Frontend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+### Backend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### AI / Machine Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sklearn" />
+</p>
+
+### Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
