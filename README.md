@@ -30,37 +30,65 @@ I enjoy transforming ideas into practical applications, building scalable web so
 
 ---
 
-## Technical Skills
+
+---
+
+## Technical Expertise
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,python,php" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=javascript,python,php" />
+
+</td>
+<td width="50%" valign="top">
 
 ### Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### Backend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+</td>
+<td width="50%" valign="top">
 
 ### Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
 
-### AI / Machine Learning
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,sklearn" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 
-### Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### AI & Machine Learning
+
+Python · NumPy · Pandas · Matplotlib · Scikit-learn
+
+</td>
+<td width="50%" valign="top">
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</td>
+</tr>
+</table>
+
+### Currently Exploring
+
+Agentic AI · MCP · Next.js · Redux Toolkit
 
 ---
 
