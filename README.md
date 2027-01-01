@@ -1,162 +1,153 @@
-\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha%20Thipparthi&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:111827,50:312E81,100:1D4ED8\&height=190\&section=header\&text=Sameeksha%20Thipparthi\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=42\&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer\&descSize=16\&descAlignY=65\&animation=fadeIn)" width="100%" alt="Sameeksha Thipparthi profile banner" />
+# Hi, I'm Sameeksha Thipparthi 👋
 
-\<a href="[https://linkedin.com/in/thipparthi-sameeksha-202bb0352](https://linkedin.com/in/thipparthi-sameeksha-202bb0352)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /> \</a>
+### AI & ML Undergraduate | Full-Stack Developer
 
-\<br/>
+Building intelligent systems. Creating meaningful software.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8B9CFB&center=true&vCenter=true&width=650&lines=Building+full-stack+applications;Exploring+Agentic+AI+%26+MCP;Turning+ideas+into+practical+software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=900\&color=8B9CFB\&center=true\&vCenter=true\&width=650\&lines=Building+full-stack+applications;Exploring+Agentic+AI+%26+MCP;Turning+ideas+into+practical+software)" alt="Typing introduction" />
+![Profile Banner](https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha%20Thipparthi&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=65&animation=fadeIn)
 
-\</div>
+<p align="center">
+  <a href="https://linkedin.com/in/thipparthi-sameeksha-202bb0352">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:[YOUR_EMAIL]">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
----
-
-## Featured Projects
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### NightShift
-
-Agentic AI system for evidence-based build failure investigation and safe recovery workflows.
-
-`Agentic AI` `MCP` `Build Automation`
-
-[View Repository →](https://github.com/thipparthi27/NightShift)
-
-\</td>
-\<td width="50%" valign="top">
-
-### PlacementHub
-
-Full-stack placement management platform with eligibility checking, skill-gap analysis, and application tracking.
-
-`React` `Node.js` `Express` `MongoDB`
-
-[View Repository →](https://github.com/thipparthi27/PlacementHub)
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### RetinaGuard AI
-
-Deep learning project focused on automated diabetic retinopathy detection using medical image analysis.
-
-`Python` `Deep Learning` `Computer Vision`
-
-[View Repository →](https://github.com/thipparthi27/RetinaGuard-AI)
-
-\</td>
-\<td width="50%" valign="top">
-
-### LeafyCart
-
-Plant marketplace web application designed to provide a simple and user-friendly online shopping experience.
-
-`HTML` `CSS` `JavaScript`
-
-[View Repository →](https://github.com/thipparthi27/LeafyCart)
-
-\</td>
-\</tr>
-\</table>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8B9CFB&center=true&vCenter=true&width=650&lines=Building+full-stack+applications;Exploring+Agentic+AI+%26+MCP;Turning+ideas+into+practical+software" alt="Typing introduction"/>
+</p>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-I'm an Artificial Intelligence and Machine Learning undergraduate interested in full-stack development and AI engineering.
+I'm a B.Tech Artificial Intelligence and Machine Learning undergraduate passionate about building practical software solutions and exploring the intersection of Full-Stack Development and Artificial Intelligence.
 
-My focus is on building practical applications, understanding system design, and exploring intelligent software solutions.
-
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning — 2027
-- 💻 Interested in full-stack development and AI engineering
-- 🤖 Exploring Agentic AI, MCP, and intelligent automation
-- 🛠️ Learning by building and improving real-world projects
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning — Expected 2027
+- 💻 Interested in Full-Stack Development and AI Engineering
+- 🤖 Exploring Agentic AI, Model Context Protocol (MCP) and intelligent automation
+- 🚀 Enjoy building projects that solve real-world problems
+- 🌱 Continuously learning new technologies and improving my development skills
 
 ---
 
-## Technical Skills
+## 🚀 Featured Projects
 
-**Languages**
+### 01. NightShift
 
-\<p> \<img src="[https://skillicons.dev/icons?i=js,python,php](https://skillicons.dev/icons?i=js,python,php)" alt="JavaScript, Python, PHP" /> \</p>
+**Agentic AI | MCP | Developer Automation**
 
-**Frontend**
+An AI-powered development workflow focused on investigating build failures and supporting safe recovery operations through MCP-based tools.
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" alt="HTML, CSS, React" />
-\</p>
+[Explore Repository →](https://github.com/thipparthi27/NightShift)
 
-**Backend**
+### 02. PlacementHub
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Node.js, Express" />
-\</p>
+**MERN Stack | React | Node.js | Express | MongoDB**
+
+A placement management platform designed to help students explore placement drives, check eligibility, identify skill gaps and track applications.
+
+[Explore Repository →](https://github.com/thipparthi27/PlacementHub)
+
+### 03. RetinaGuard AI
+
+**Python | Deep Learning | Medical Image Analysis**
+
+An AI-based project focused on diabetic retinopathy detection and classification using retinal images.
+
+[Explore Repository →](https://github.com/thipparthi27/RetinaGuard-AI)
+
+### 04. LeafyCart
+
+**Web Development | HTML | CSS | JavaScript**
+
+A plant marketplace web application designed to provide a simple and user-friendly online shopping experience.
+
+[Explore Repository →](https://github.com/thipparthi27/LeafyCart)
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Frontend Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+**Backend Development**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 
 **Databases**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" alt="MongoDB, MySQL" />
-\</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**AI, Machine Learning & Data Science**
+**AI & Data Science**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,sklearn](https://skillicons.dev/icons?i=python,sklearn)" alt="Python and Scikit-learn" /> \</p>
-
-`NumPy` · `Pandas` · `Matplotlib` · `Scikit-learn`
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Machine Learning fundamentals
 
 **Developer Tools**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" alt="Git, GitHub, VS Code" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Currently Exploring
+## 🌱 Currently Exploring
 
-\<p>
-\<img src="[https://img.shields.io/badge/Agentic_AI-6C63FF?style=flat-square](https://img.shields.io/badge/Agentic_AI-6C63FF?style=flat-square)" alt="Agentic AI" />
-\<img src="[https://img.shields.io/badge/MCP-5865F2?style=flat-square](https://img.shields.io/badge/MCP-5865F2?style=flat-square)" alt="MCP" />
-\<img src="[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)" alt="Next.js" />
-\<img src="[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square\&logo=redux\&logoColor=white)" alt="Redux Toolkit" />
-\</p>
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-Exploring-6C63FF?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-Learning-4B8BBE?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-Learning-000000?style=flat-square&logo=next.js)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-Learning-764ABC?style=flat-square&logo=redux)
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thipparthi27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<img src="[https://raw.githubusercontent.com/thipparthi27/thipparthi27/main/images/userstats.svg](https://raw.githubusercontent.com/thipparthi27/thipparthi27/main/images/userstats.svg)" width="96%" alt="GitHub statistics dashboard" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thipparthi27&layout=compact&theme=tokyonight&hide_border=true)
 
-\<br/>\<br/>
+![GitHub Streak](https://streak-stats.demolab.com?user=thipparthi27&theme=tokyonight&hide_border=true)
 
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=thipparthi27&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8](https://github-readme-streak-stats.herokuapp.com/?user=thipparthi27\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=818CF8\&fire=818CF8\&currStreakLabel=818CF8)" width="96%" alt="GitHub contribution streak" />
-
-\</div>
+![GitHub Activity Statistics](https://raw.githubusercontent.com/thipparthi27/thipparthi27/main/images/userstats.svg)
 
 ---
 
-## 3D Contribution Graph
+## 📈 Contribution Activity
 
-\<div align="center">
-
-\<img src="profile-3d-contrib/profile-night-rainbow\.svg" width="96%" alt="3D GitHub contribution graph" />
-
-\</div>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=thipparthi27&theme=tokyo-night&hide_border=true)
 
 ---
 
-\<div align="center">
+## 🤝 Let's Connect
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:1D4ED8&height=90&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:111827,50:312E81,100:1D4ED8\&height=90\&section=footer\&animation=fadeIn)" width="100%" alt="Profile footer" />
+Interested in collaborating on software projects, AI applications, or innovative development ideas?
 
-**Building. Learning. Improving.**
+- **LinkedIn:** [Connect with me](https://linkedin.com/in/thipparthi-sameeksha-202bb0352)
+- **Email:** [YOUR_EMAIL]
 
-\</div>
+---
+
+<p align="center">
+  <i>Building. Learning. Improving.</i>
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:1D4ED8&height=80&section=footer)
