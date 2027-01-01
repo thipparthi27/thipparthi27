@@ -164,10 +164,10 @@ HTML · CSS · JavaScript
 
 <div align="center">
   <img
-    src="./images/usersstat.svg"
-    alt="GitHub Statistics"
-    width="95%"
-  />
+  src="https://raw.githubusercontent.com/thipparthi27/thipparthi27/refs/heads/main/images/userstats.svg"
+  alt="GitHub Statistics"
+  width="95%"
+/>
 </div>
 
 
