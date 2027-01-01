@@ -1,4 +1,3 @@
-
 <!-- ================= HEADER ================= -->
 
 <p align="center">
@@ -42,83 +41,169 @@
 
 <p align="center">
   <a href="https://github.com/thipparthi27/NightShift">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thipparthi27&repo=NightShift&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA&text_color=E5E7EB" width="48%" alt="NightShift Project Card"/>
-  </a>
-  <a href="https://github.com/thipparthi27/PlacementHub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thipparthi27&repo=PlacementHub&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA&text_color=E5E7EB" width="48%" alt="PlacementHub Project Card"/>
+    <img src="https://img.shields.io/badge/🌙_NightShift-Explore_Project-312E81?style=for-the-badge&labelColor=111827" alt="NightShift"/>
   </a>
 </p>
 
 <p align="center">
+  Agentic AI-powered developer automation system focused on investigating build failures, collecting evidence, and safe recovery workflows.
+</p>
+
+<p align="center">
+  <sub>Agentic AI · MCP · Developer Automation</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/thipparthi27/PlacementHub">
+    <img src="https://img.shields.io/badge/🎯_PlacementHub-Explore_Project-1D4ED8?style=for-the-badge&labelColor=111827" alt="PlacementHub"/>
+  </a>
+</p>
+
+<p align="center">
+  Placement management platform with drive listings, eligibility checks, skill gap analysis, and application tracking.
+</p>
+
+<p align="center">
+  <sub>MongoDB · Express.js · React · Node.js</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/thipparthi27/RetinaGuard-AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thipparthi27&repo=RetinaGuard-AI&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA&text_color=E5E7EB" width="48%" alt="RetinaGuard AI Project Card"/>
+    <img src="https://img.shields.io/badge/🧠_RetinaGuard_AI-Explore_Project-4338CA?style=for-the-badge&labelColor=111827" alt="RetinaGuard AI"/>
   </a>
+</p>
+
+<p align="center">
+  Deep learning-based project for diabetic retinopathy detection using retinal images.
+</p>
+
+<p align="center">
+  <sub>Python · Deep Learning · Image Classification</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/thipparthi27/LeafyCart">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thipparthi27&repo=LeafyCart&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA&text_color=E5E7EB" width="48%" alt="LeafyCart Project Card"/>
+    <img src="https://img.shields.io/badge/🌿_LeafyCart-Explore_Project-2563EB?style=for-the-badge&labelColor=111827" alt="LeafyCart"/>
   </a>
+</p>
+
+<p align="center">
+  Responsive plant marketplace web application with a user-friendly interface.
+</p>
+
+<p align="center">
+  <sub>HTML · CSS · JavaScript</sub>
 </p>
 
 ---
 
 ## 🛠️ Technical Stack
 
-### Programming Languages
-
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></a>
-  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/></a>
+<p align="center">
+  <i>Technologies I work with and use to build applications.</i>
 </p>
 
-### Frontend Development
+### 💻 Programming Languages
 
-<p>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/></a>
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  </a>
+  <a href="https://www.php.net/">
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  </a>
 </p>
 
-### Backend Development
+### 🎨 Frontend Development
 
-<p>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/></a>
-  <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP"><img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/></a>
+<p align="center">
+  <a href="https://react.dev/">
+    <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  </a>
 </p>
 
-### Databases
+### ⚙️ Backend Development
 
-<p>
-  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/></a>
-  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/></a>
+<p align="center">
+  <a href="https://nodejs.org/">
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  </a>
+  <a href="https://expressjs.com/">
+    <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP">
+    <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
+  </a>
 </p>
 
-### AI & Data Science
+### 🗄️ Databases
 
-<p>
-  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/></a>
-  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/></a>
-  <a href="https://matplotlib.org/"><img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/></a>
-  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/></a>
+<p align="center">
+  <a href="https://www.mongodb.com/">
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  </a>
 </p>
 
-### Developer Tools
+### 🤖 AI & Data Science
 
-<p>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/></a>
+<p align="center">
+  <a href="https://numpy.org/">
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  </a>
+  <a href="https://pandas.pydata.org/">
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  </a>
+  <a href="https://matplotlib.org/">
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  </a>
+  <a href="https://scikit-learn.org/">
+    <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  </a>
+</p>
+
+### 🔧 Developer Tools
+
+<p align="center">
+  <a href="https://git-scm.com/">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 ## 🌱 Currently Exploring
 
-<p>
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/></a>
-  <a href="https://redux-toolkit.js.org/"><img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/></a>
-  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/Agentic_AI-312E81?style=for-the-badge"/></a>
-  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-1D4ED8?style=for-the-badge"/></a>
+<p align="center">
+  <a href="https://nextjs.org/">
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  </a>
+  <a href="https://redux-toolkit.js.org/">
+    <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+  </a>
+  <a href="https://modelcontextprotocol.io/">
+    <img src="https://img.shields.io/badge/Agentic_AI-312E81?style=for-the-badge"/>
+  </a>
+  <a href="https://modelcontextprotocol.io/">
+    <img src="https://img.shields.io/badge/MCP-1D4ED8?style=for-the-badge"/>
+  </a>
 </p>
 
 ---
@@ -126,7 +211,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thipparthi27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA&text_color=E5E7EB" alt="GitHub Statistics"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thipparthi27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=60A5FA&text_color=E5E7EB" alt="GitHub Stats"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thipparthi27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=E5E7EB" alt="Top Languages"/>
 </p>
 
