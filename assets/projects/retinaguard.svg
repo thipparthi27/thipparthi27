@@ -1,19 +1,153 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#111827"/>
-      <stop offset="55%" stop-color="#4338CA"/>
-      <stop offset="100%" stop-color="#6D28D9"/>
-    </linearGradient>
-  </defs>
-  <rect width="600" height="240" rx="22" fill="url(#bg)"/>
-  <rect x="12" y="12" width="576" height="216" rx="17" fill="none" stroke="#C4B5FD" stroke-opacity=".35"/>
-  <circle cx="510" cy="65" r="85" fill="#A78BFA" opacity=".12"/>
-  <text x="38" y="62" fill="#DDD6FE" font-family="Arial" font-size="15" font-weight="bold" letter-spacing="3">03 / FEATURED PROJECT</text>
-  <text x="38" y="119" fill="#FFFFFF" font-family="Arial" font-size="36" font-weight="bold">RetinaGuard AI</text>
-  <text x="38" y="153" fill="#EDE9FE" font-family="Arial" font-size="17">Python • Deep Learning • Computer Vision</text>
-  <text x="38" y="196" fill="#DDD6FE" font-family="Arial" font-size="14">AI-powered retinal image classification.</text>
-  <circle cx="530" cy="150" r="28" fill="none" stroke="#DDD6FE" stroke-width="3"/>
-  <circle cx="530" cy="150" r="12" fill="none" stroke="#DDD6FE" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080E1B"/>
+    <stop offset="55%" stop-color="#101B31"/>
+    <stop offset="100%" stop-color="#172746"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#334D78"/>
+    <stop offset="50%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#2563EB"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#A5B4FC"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1B3153"/>
+    <stop offset="100%" stop-color="#0B172B"/>
+  </linearGradient>
+  <radialGradient id="retina" cx="48%" cy="45%" r="58%">
+    <stop offset="0%" stop-color="#E7A47E"/>
+    <stop offset="42%" stop-color="#A84E45"/>
+    <stop offset="78%" stop-color="#642D3D"/>
+    <stop offset="100%" stop-color="#201A35"/>
+  </radialGradient>
+  <radialGradient id="retinaGlow">
+    <stop offset="0%" stop-color="#F8C49A" stop-opacity=".35"/>
+    <stop offset="100%" stop-color="#F8C49A" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+    <feOffset dy="5"/>
+    <feComponentTransfer>
+      <feFuncA type="linear" slope=".55"/>
+    </feComponentTransfer>
+    <feMerge>
+      <feMergeNode/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <clipPath id="retinaClip">
+    <circle cx="468" cy="193" r="66"/>
+  </clipPath>
+</defs>
+
+<!-- Background -->
+<rect width="760" height="340" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="758" height="338" rx="17" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+<g stroke="#8BA8D8" stroke-opacity=".045">
+  <path d="M0 60 H760 M0 120 H760 M0 180 H760 M0 240 H760 M0 300 H760"/>
+  <path d="M60 0 V340 M120 0 V340 M180 0 V340 M240 0 V340 M300 0 V340 M360 0 V340"/>
+</g>
+
+<!-- Header -->
+<text x="34" y="38" fill="#8DA6C9" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.5">03 / FEATURED PROJECT</text>
+
+<!-- Left content -->
+<text x="35" y="105" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="-1.5">RetinaGuard AI</text>
+<rect x="35" y="120" width="54" height="3" rx="1.5" fill="url(#accent)" filter="url(#glow)"/>
+<text x="35" y="157" fill="#C4D5EF" font-family="Arial,sans-serif" font-size="16">AI-Powered Retinal Image Analysis</text>
+
+<text x="35" y="195" fill="#879BB9" font-family="Arial,sans-serif" font-size="13">Analyzes retinal fundus images using deep</text>
+<text x="35" y="215" fill="#879BB9" font-family="Arial,sans-serif" font-size="13">learning for diabetic retinopathy classification.</text>
+
+<rect x="35" y="247" width="62" height="25" rx="5" fill="#182A45" stroke="#405B83" stroke-opacity=".8"/>
+<text x="66" y="263" text-anchor="middle" fill="#C4D5F5" font-family="Arial,sans-serif" font-size="10">PYTHON</text>
+<rect x="105" y="247" width="91" height="25" rx="5" fill="#182A45" stroke="#405B83" stroke-opacity=".8"/>
+<text x="150.5" y="263" text-anchor="middle" fill="#C4D5F5" font-family="Arial,sans-serif" font-size="10">DEEP LEARNING</text>
+
+<text x="35" y="310" fill="#637B9F" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">RETINAL IMAGING • AI • CLASSIFICATION</text>
+
+<!-- Analysis panel depth -->
+<rect x="361" y="72" width="370" height="230" rx="11" fill="#050B17" opacity=".65" filter="url(#shadow)"/>
+<rect x="355" y="65" width="370" height="230" rx="10" fill="url(#panel)" stroke="#5876A5" stroke-opacity=".8"/>
+<path d="M365 66 H715" stroke="#9AB8E8" stroke-opacity=".22"/>
+<path d="M355 104 H725" stroke="#344967" stroke-opacity=".8"/>
+
+<!-- Panel header -->
+<circle cx="375" cy="85" r="3.5" fill="#64748B"/>
+<circle cx="388" cy="85" r="3.5" fill="#64748B"/>
+<circle cx="401" cy="85" r="3.5" fill="#64748B"/>
+<text x="708" y="89" text-anchor="end" fill="#8097B8" font-family="Arial,sans-serif" font-size="9">RETINAL IMAGE ANALYSIS</text>
+
+<text x="375" y="126" fill="#8198B9" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">FUNDUS IMAGE PROCESSING</text>
+
+<!-- Retinal image frame -->
+<rect x="379" y="141" width="178" height="126" rx="7" fill="#080F1D" opacity=".7"/>
+<rect x="375" y="137" width="178" height="126" rx="7" fill="#172A47" stroke="#6685BA" stroke-opacity=".65" filter="url(#shadow)"/>
+
+<circle cx="464" cy="200" r="67" fill="#0A1121" opacity=".8"/>
+<circle cx="468" cy="193" r="66" fill="url(#retina)" stroke="#B77A76" stroke-opacity=".6" stroke-width="1.2"/>
+
+<!-- Retinal vessel illustration -->
+<g clip-path="url(#retinaClip)" fill="none" stroke-linecap="round">
+  <circle cx="468" cy="193" r="60" fill="url(#retinaGlow)"/>
+  <path d="M468 193 C445 175 425 166 414 147 M445 175 C432 160 431 151 426 139 M445 175 C425 179 412 190 404 205 M445 175 C436 190 434 205 422 222 M468 193 C484 174 502 159 518 149 M484 174 C488 157 500 146 506 133 M484 174 C506 177 526 189 536 201 M468 193 C491 204 506 220 514 239 M468 193 C453 213 452 232 443 247 M468 193 C475 219 483 239 479 256" stroke="#E8A18C" stroke-width="2.2" opacity=".85"/>
+  <path d="M445 175 L433 169 L421 170 M425 186 L417 182 M434 205 L423 213 L413 229 M484 174 L495 168 L507 170 M502 184 L518 180 M484 216 L496 229 L506 244 M453 213 L439 225 L433 240 M475 219 L466 237 L463 251" stroke="#D88479" stroke-width="1.3" opacity=".8"/>
+  <path d="M468 193 L448 181 L436 158 M468 193 L489 184 L511 190 M468 193 L454 214 L443 234" stroke="#F0B09A" stroke-width="1" opacity=".7"/>
+</g>
+
+<!-- Retinal optic disc -->
+<circle cx="468" cy="193" r="12" fill="#F2C69E" opacity=".85"/>
+<circle cx="468" cy="193" r="6" fill="#F9D9B2" opacity=".8"/>
+
+<!-- Scanning line animation -->
+<g clip-path="url(#retinaClip)">
+  <rect x="402" y="127" width="132" height="2" fill="#93C5FD" opacity=".8" filter="url(#glow)">
+    <animate attributeName="y" values="127;259;127" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="402" y="127" width="132" height="13" fill="#60A5FA" opacity=".07">
+    <animate attributeName="y" values="114;246;114" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<!-- Scan corners -->
+<g stroke="#93C5FD" stroke-width="1.5" fill="none" opacity=".8">
+  <path d="M383 151 V145 H389 M547 151 V145 H541 M383 249 V255 H389 M547 249 V255 H541"/>
+</g>
+
+<!-- Classification panel -->
+<rect x="567" y="137" width="142" height="126" rx="7" fill="#0A1425" stroke="#405B83" stroke-opacity=".8"/>
+<text x="580" y="158" fill="#A9BEDD" font-family="Arial,sans-serif" font-size="9" letter-spacing=".8">MODEL ANALYSIS</text>
+<path d="M580 168 H696" stroke="#405B83" stroke-opacity=".7"/>
+
+<text x="580" y="187" fill="#8097B8" font-family="Arial,sans-serif" font-size="9">INPUT</text>
+<text x="580" y="202" fill="#DCE8F8" font-family="Arial,sans-serif" font-size="11">Fundus image</text>
+
+<text x="580" y="223" fill="#8097B8" font-family="Arial,sans-serif" font-size="9">CLASSIFICATION</text>
+<rect x="580" y="231" width="112" height="20" rx="4" fill="#243C61" stroke="#6685BA" stroke-opacity=".7"/>
+<text x="636" y="244" text-anchor="middle" fill="#C8D8F2" font-family="Arial,sans-serif" font-size="9">DR CLASS OUTPUT</text>
+
+<!-- Footer terminal -->
+<path d="M375 273 H705" stroke="#344967" stroke-opacity=".8"/>
+<text x="375" y="285" fill="#7F9BC0" font-family="monospace" font-size="9">$ model.analyze(image)</text>
+<rect x="507" y="277" width="5" height="10" fill="#60A5FA">
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+
+<!-- Project action -->
+<rect x="566" y="305" width="159" height="25" rx="5" fill="#1C3154" stroke="#6685BA" stroke-opacity=".7"/>
+<path d="M571 306 H720" stroke="#A8C5F0" stroke-opacity=".18"/>
+<text x="645" y="322" text-anchor="middle" fill="#DCEAFE" font-family="Arial,sans-serif" font-size="10" font-weight="bold" letter-spacing="1">VIEW REPOSITORY  ↗</text>
 </svg>
