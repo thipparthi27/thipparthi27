@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="55%" stop-color="#166534"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="240" rx="22" fill="url(#bg)"/>
+  <rect x="12" y="12" width="576" height="216" rx="17" fill="none" stroke="#86EFAC" stroke-opacity=".35"/>
+  <circle cx="510" cy="65" r="85" fill="#4ADE80" opacity=".12"/>
+  <text x="38" y="62" fill="#BBF7D0" font-family="Arial" font-size="15" font-weight="bold" letter-spacing="3">04 / FEATURED PROJECT</text>
+  <text x="38" y="119" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">LeafyCart</text>
+  <text x="38" y="153" fill="#DCFCE7" font-family="Arial" font-size="17">HTML • CSS • JavaScript</text>
+  <text x="38" y="196" fill="#BBF7D0" font-family="Arial" font-size="14">A simple and responsive plant marketplace.</text>
+  <path d="M530 175 C480 145 505 105 545 112 C560 145 548 164 530 175 Z" fill="none" stroke="#BBF7D0" stroke-width="3"/>
+  <path d="M530 175 Q530 140 545 112" fill="none" stroke="#BBF7D0" stroke-width="3"/>
+</svg>
