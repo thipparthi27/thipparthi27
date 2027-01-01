@@ -1,19 +1,93 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#111827"/>
-      <stop offset="55%" stop-color="#312E81"/>
-      <stop offset="100%" stop-color="#1D4ED8"/>
-    </linearGradient>
-  </defs>
-  <rect width="600" height="240" rx="22" fill="url(#bg)"/>
-  <rect x="12" y="12" width="576" height="216" rx="17" fill="none" stroke="#A5B4FC" stroke-opacity=".35"/>
-  <circle cx="510" cy="65" r="85" fill="#818CF8" opacity=".12"/>
-  <circle cx="510" cy="65" r="55" fill="#A5B4FC" opacity=".08"/>
-  <text x="38" y="62" fill="#C4B5FD" font-family="Arial" font-size="15" font-weight="bold" letter-spacing="3">01 / FEATURED PROJECT</text>
-  <text x="38" y="119" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">NightShift</text>
-  <text x="38" y="153" fill="#DBEAFE" font-family="Arial" font-size="17">Agentic AI • MCP • Developer Automation</text>
-  <text x="38" y="196" fill="#C7D2FE" font-family="Arial" font-size="14">Investigate. Understand. Recover safely.</text>
-  <path d="M520 145 l18 18 30 -38" fill="none" stroke="#C4B5FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080E1B"/>
+    <stop offset="55%" stop-color="#101B31"/>
+    <stop offset="100%" stop-color="#172746"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#334D78"/>
+    <stop offset="50%" stop-color="#818CF8"/>
+    <stop offset="100%" stop-color="#2563EB"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#60A5FA"/>
+    <stop offset="100%" stop-color="#A5B4FC"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#152440"/>
+    <stop offset="100%" stop-color="#0C172A"/>
+  </linearGradient>
+</defs>
+
+<rect width="760" height="340" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="758" height="338" rx="17" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+<g stroke="#8BA8D8" stroke-opacity=".045">
+  <path d="M0 60 H760 M0 120 H760 M0 180 H760 M0 240 H760 M0 300 H760"/>
+  <path d="M60 0 V340 M120 0 V340 M180 0 V340 M240 0 V340 M300 0 V340 M360 0 V340"/>
+</g>
+
+<!-- Header -->
+<text x="34" y="38" fill="#8DA6C9" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.5">AUTONOMOUS ENGINEERING / PROJECT 01</text>
+
+<!-- Left content -->
+<text x="35" y="105" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="-1.5">NightShift</text>
+<rect x="35" y="120" width="54" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="35" y="157" fill="#C4D5EF" font-family="Arial,sans-serif" font-size="16">Agentic AI for Developer Automation</text>
+
+<text x="35" y="195" fill="#879BB9" font-family="Arial,sans-serif" font-size="13">Investigates build failures, collects evidence,</text>
+<text x="35" y="215" fill="#879BB9" font-family="Arial,sans-serif" font-size="13">and supports safe, controlled recovery.</text>
+
+<rect x="35" y="247" width="79" height="25" rx="5" fill="#182A45" stroke="#405B83" stroke-opacity=".8"/>
+<text x="74" y="263" text-anchor="middle" fill="#C4D5F5" font-family="Arial,sans-serif" font-size="10">AGENTIC AI</text>
+<rect x="122" y="247" width="48" height="25" rx="5" fill="#182A45" stroke="#405B83" stroke-opacity=".8"/>
+<text x="146" y="263" text-anchor="middle" fill="#C4D5F5" font-family="Arial,sans-serif" font-size="10">MCP</text>
+
+<text x="35" y="310" fill="#637B9F" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">INTELLIGENCE • EVIDENCE • RECOVERY</text>
+
+<!-- Engineering workflow panel -->
+<rect x="355" y="65" width="370" height="230" rx="10" fill="url(#panel)" stroke="#3B5276" stroke-opacity=".8"/>
+<path d="M355 104 H725" stroke="#344967" stroke-opacity=".8"/>
+
+<circle cx="375" cy="85" r="3.5" fill="#64748B"/>
+<circle cx="388" cy="85" r="3.5" fill="#64748B"/>
+<circle cx="401" cy="85" r="3.5" fill="#64748B"/>
+<text x="708" y="89" text-anchor="end" fill="#8097B8" font-family="Arial,sans-serif" font-size="9">AGENT TRACE</text>
+
+<text x="375" y="126" fill="#8198B9" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">AUTONOMOUS RECOVERY PIPELINE</text>
+
+<path d="M390 159 V245" stroke="#425C82" stroke-width="1.5" stroke-dasharray="3 5"/>
+<path d="M390 159 V245" stroke="#60A5FA" stroke-width="1.5" stroke-dasharray="10 35">
+  <animate attributeName="stroke-dashoffset" values="0;-45" dur="3s" repeatCount="indefinite"/>
+</path>
+
+<circle cx="390" cy="159" r="9" fill="#1C3658" stroke="#60A5FA" stroke-width="1.5"/>
+<path d="M386 159 L389 162 L395 155" fill="none" stroke="#BFDBFE" stroke-width="1.5"/>
+<text x="412" y="155" fill="#DCE8F8" font-family="Arial,sans-serif" font-size="12">Build failure detected</text>
+<text x="412" y="170" fill="#748CAA" font-family="Arial,sans-serif" font-size="9">DIAGNOSTIC INPUT</text>
+<text x="703" y="163" text-anchor="end" fill="#60A5FA" font-family="Arial,sans-serif" font-size="9">01</text>
+
+<circle cx="390" cy="203" r="9" fill="#1C3658" stroke="#818CF8" stroke-width="1.5"/>
+<path d="M386 203 H394 M390 199 V207" stroke="#C7D2FE" stroke-width="1.3"/>
+<text x="412" y="199" fill="#DCE8F8" font-family="Arial,sans-serif" font-size="12">AI agent investigates</text>
+<text x="412" y="214" fill="#748CAA" font-family="Arial,sans-serif" font-size="9">REASONING &amp; EVIDENCE</text>
+<text x="703" y="207" text-anchor="end" fill="#A5B4FC" font-family="Arial,sans-serif" font-size="9">02</text>
+
+<circle cx="390" cy="247" r="9" fill="#1C3658" stroke="#34D399" stroke-width="1.5"/>
+<path d="M386 247 L389 250 L395 243" fill="none" stroke="#A7F3D0" stroke-width="1.5"/>
+<text x="412" y="243" fill="#DCE8F8" font-family="Arial,sans-serif" font-size="12">Controlled recovery</text>
+<text x="412" y="258" fill="#748CAA" font-family="Arial,sans-serif" font-size="9">GUARDED EXECUTION</text>
+<text x="703" y="251" text-anchor="end" fill="#34D399" font-family="Arial,sans-serif" font-size="9">03</text>
+
+<path d="M375 273 H705" stroke="#344967" stroke-opacity=".8"/>
+<text x="375" y="285" fill="#7F9BC0" font-family="monospace" font-size="9">$ agent.monitor</text>
+<rect x="474" y="277" width="6" height="10" fill="#60A5FA">
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+
+<!-- Project action -->
+<rect x="566" y="305" width="159" height="25" rx="5" fill="#1C3154" stroke="#6685BA" stroke-opacity=".7"/>
+<text x="645" y="322" text-anchor="middle" fill="#DCEAFE" font-family="Arial,sans-serif" font-size="10" font-weight="bold" letter-spacing="1">VIEW REPOSITORY  ↗</text>
 </svg>
