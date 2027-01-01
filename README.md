@@ -163,15 +163,11 @@ HTML · CSS · JavaScript
 ## GitHub Analytics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thipparthi27&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thipparthi27&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=thipparthi27&theme=github-compact&hide_border=true&area=true" />
-
+  <img
+    src="./images/usersstat.svg"
+    alt="GitHub Statistics"
+    width="95%"
+  />
 </div>
 
 
