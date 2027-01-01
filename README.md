@@ -6,7 +6,7 @@
 Building intelligent systems. Creating meaningful software.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha%20Thipparthi&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=55" width="100%" />
+  <img src="[https://capsule-render.vercel.app/api?](https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha+Thipparthi&fontSize=42&fontColor=FFFFFF&utm_source=chatgpt.com)type=waving&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha%20Thipparthi&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=55" width="100%" />
 </p>
 
 <p align="center">
