@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="55%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="240" rx="22" fill="url(#bg)"/>
+  <rect x="12" y="12" width="576" height="216" rx="17" fill="none" stroke="#93C5FD" stroke-opacity=".35"/>
+  <circle cx="510" cy="65" r="85" fill="#60A5FA" opacity=".12"/>
+  <text x="38" y="62" fill="#BFDBFE" font-family="Arial" font-size="15" font-weight="bold" letter-spacing="3">02 / FEATURED PROJECT</text>
+  <text x="38" y="119" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">PlacementHub</text>
+  <text x="38" y="153" fill="#DBEAFE" font-family="Arial" font-size="17">MongoDB • Express • React • Node.js</text>
+  <text x="38" y="196" fill="#BFDBFE" font-family="Arial" font-size="14">Discover opportunities. Track your journey.</text>
+  <rect x="510" y="135" width="48" height="38" rx="7" fill="none" stroke="#BFDBFE" stroke-width="3"/>
+  <path d="M520 135 v-10 h28 v10 M520 150 h28 M534 145 v10" fill="none" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+</svg>
