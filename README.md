@@ -5,7 +5,9 @@
 
 Building intelligent systems. Creating meaningful software.
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha%20Thipparthi&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=65&animation=fadeIn)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:1D4ED8&height=190&section=header&text=Sameeksha%20Thipparthi&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=55" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/thipparthi-sameeksha-202bb0352">
@@ -134,7 +136,9 @@ A plant marketplace web application designed to provide a simple and user-friend
 ## 📈 Contribution Activity
 
 ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=thipparthi27&theme=tokyo-night&hide_border=true)
-
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+</p>
 ---
 
 ## 🤝 Let's Connect
